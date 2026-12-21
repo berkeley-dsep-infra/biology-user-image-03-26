@@ -1,4 +1,4 @@
-FROM us-central1-docker.pkg.dev/ucb-datahub-2018/base-images-repo/base-r-image:0af0740
+FROM us-central1-docker.pkg.dev/ucb-datahub-2018/base-images-repo/base-r-image:ecb0295
 
 USER root
 
